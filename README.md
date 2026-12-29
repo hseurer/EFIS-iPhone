@@ -1,7 +1,7 @@
 # EFIS / HSI for iPhone
 
 **Experimental. Not certified. Never use it as a primary, backup or sole reference.**
-The flight core is tested in simulation. The app has not yet been compiled with Apple's tools or run on an iPhone.
+The flight core is tested in simulation. It compiles with Apple's tools but has not yet been run on an iPhone.
 
 Needs iOS 15 or later. Portrait only. Track strip across the top, then attitude, with the HSI below, all always visible.
 The strip (HDG M) is magnetic heading from the phone's compass. The HSI (TRK M) is GPS track. In a crosswind they
