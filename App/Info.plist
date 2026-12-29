@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleExecutable</key><string>EFIS</string>
+<key>CFBundleIdentifier</key><string>com.example.knobefis</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleName</key><string>EFIS</string>
+<key>CFBundleDisplayName</key><string>EFIS</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
+<key>MinimumOSVersion</key><string>15.0</string>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>UIDeviceFamily</key><array><integer>1</integer></array>
+<key>UIRequiredDeviceCapabilities</key><array><string>arm64</string><string>gyroscope</string><string>magnetometer</string><string>gps</string></array>
+<key>UILaunchScreen</key><dict/>
+<key>UIRequiresFullScreen</key><true/>
+<key>UIStatusBarHidden</key><true/>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>CFBundleIcons</key><dict><key>CFBundlePrimaryIcon</key><dict>
+<key>CFBundleIconFiles</key><array><string>Icon60x60</string></array></dict></dict>
+<key>UIApplicationSceneManifest</key><dict>
+<key>UIApplicationSupportsMultipleScenes</key><false/>
+<key>UISceneConfigurations</key><dict><key>UIWindowSceneSessionRoleApplication</key><array><dict>
+<key>UISceneConfigurationName</key><string>Default</string>
+<key>UISceneDelegateClassName</key><string>SceneDelegate</string></dict></array></dict></dict>
+<key>NSLocationWhenInUseUsageDescription</key><string>GPS velocity keeps the horizon level during turns and speed changes, and provides ground speed, track and navigation.</string>
+<key>NSMotionUsageDescription</key><string>The gyroscope, accelerometer, compass and pressure sensor drive the attitude and heading display.</string>
+</dict></plist>
